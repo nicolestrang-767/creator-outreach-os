@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir=false --import-alias=\"@/*\" --yes)",
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir=false --import-alias=\"@/*\" --yes --skip-install)",
+      "Read(//private/tmp/**)",
+      "Bash(npx create-next-app@latest creator-outreach-os --typescript --tailwind --eslint --app --src-dir=false --import-alias=\"@/*\" --yes)",
+      "Bash(npm install:*)",
+      "Bash(npx shadcn@latest init --yes --base-color slate)",
+      "Bash(npx shadcn@latest init --yes)",
+      "Bash(npx shadcn@latest init)",
+      "Bash(pkill -f shadcn)",
+      "Bash(ls \"/Users/nicolestrang/Desktop/Creator Outreach OS/app/\\(app\\)\")",
+      "Bash(ls \"/Users/nicolestrang/Desktop/Creator Outreach OS/app/\\(app\\)/creators/\")",
+      "Bash(npx tsc:*)",
+      "Bash(node \"/Users/nicolestrang/Desktop/Creator Outreach OS/node_modules/typescript/bin/tsc\" --noEmit --project \"/Users/nicolestrang/Desktop/Creator Outreach OS/tsconfig.json\")",
+      "Bash(node node_modules/typescript/bin/tsc --noEmit)",
+      "Bash(npm run:*)",
+      "Bash(node node_modules/next/dist/bin/next build)",
+      "Bash(ls \"/Users/nicolestrang/Desktop/Creator Outreach OS/app/\\(app\\)/\")"
+    ]
+  }
+}
